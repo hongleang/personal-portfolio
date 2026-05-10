@@ -2,7 +2,7 @@
 
 My personal portfolio site built with Nuxt 3, Vue 3, and Nuxt Content. Content is written in Markdown and the site is deployed on Vercel.
 
-> 🚧 **Live site coming soon**
+> https://personal-portfolio-kappa-nine-13.vercel.app/
 
 ---
 
