@@ -1,75 +1,60 @@
-# Nuxt Content Starter
+## Overview
 
-Look at the [Nuxt Content documentation](https://content.nuxt.com) to learn more.
+My personal portfolio site built with Nuxt 3, Vue 3, and Nuxt Content. Content is written in Markdown and the site is deployed on Vercel.
 
-## Setup
+> 🚧 **Live site coming soon**
 
-Make sure to install dependencies:
+---
+
+## Pages
+
+- **Home** — Introduction, stack, and experience overview
+- **Projects** — Selected work with descriptions and links
+- **About Me** — Background, story, and what I'm working toward
+
+---
+
+## 🛠️ Built With
+
+| Tool | Purpose |
+|---|---|
+| [Nuxt 3](https://nuxt.com) | Framework |
+| [Vue 3](https://vuejs.org) | UI layer |
+| [Nuxt Content](https://content.nuxt.com) | Markdown-driven pages |
+| [Tailwind CSS](https://tailwindcss.com) | Styling |
+| [TypeScript](https://www.typescriptlang.org) | Type safety |
+| [Vercel](https://vercel.com) | Deployment & hosting |
+
+---
+
+## Running Locally
+
+**Prerequisites:** Node.js v18+ and pnpm
 
 ```bash
-# npm
-npm install
+# 1. Clone the repo
+git clone https://github.com/hongleang/personal-portfolio.git
+cd personal-portfolio
 
-# pnpm
+# 2. Install dependencies
 pnpm install
 
-# yarn
-yarn install
-
-# bun
-bun install
-```
-
-## Development Server
-
-Start the development server on `http://localhost:3000`:
-
-```bash
-# npm
-npm run dev
-
-# pnpm
+# 3. Start the dev server
 pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
 ```
 
-## Production
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-Build the application for production:
+---
+
+## 📦 Build & Deploy
 
 ```bash
-# npm
-npm run build
-
-# pnpm
+# Build for production
 pnpm build
 
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
-npm run preview
-
-# pnpm
+# Preview production build locally
 pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
 ```
 
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+Made by [Hongleang Lim](https://github.com/hongleang) · Adelaide, AU
